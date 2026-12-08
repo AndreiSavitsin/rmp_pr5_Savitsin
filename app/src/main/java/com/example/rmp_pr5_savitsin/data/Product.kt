@@ -6,5 +6,6 @@ data class Product(
     val description: String,
     val article: String,
     val category: String,
-    val price: Double
+    val price: Double,
+    val country: String
 )

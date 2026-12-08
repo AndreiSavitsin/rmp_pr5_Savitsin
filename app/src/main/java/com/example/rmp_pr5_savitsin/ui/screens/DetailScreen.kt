@@ -84,6 +84,10 @@ fun DetailScreen(productId: Int, navController: NavHostController) {
                     color = MaterialTheme.colorScheme.primary
                 )
                 Text(
+                    text = "Страна: ${product.country}",
+                    style = MaterialTheme.typography.bodyLarge
+                )
+                Text(
                     text = product.description,
                     style = MaterialTheme.typography.bodyMedium
                 )

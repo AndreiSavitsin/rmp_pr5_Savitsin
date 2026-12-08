@@ -10,7 +10,8 @@ object ProductRepository {
             description = "Мощный смартфон с AMOLED-экраном 120 Гц и батареей 5000 мАч.",
             article = "ART-001",
             category = "Смартфоны",
-            price = 45990.00
+            price = 45990.00,
+            country = "США"
         ),
         Product(
             id = 2,
@@ -18,7 +19,8 @@ object ProductRepository {
             description = "Беспроводные наушники с активным шумоподавлением и кейсом.",
             article = "ART-002",
             category = "Аксессуары",
-            price = 8990.50
+            price = 8990.50,
+            country = "Китай"
         ),
         Product(
             id = 3,
@@ -26,7 +28,8 @@ object ProductRepository {
             description = "Тонкий и легкий ноутбук для работы и учебы. 16 ГБ ОЗУ, 512 ГБ SSD.",
             article = "ART-003",
             category = "Ноутбуки",
-            price = 74900.00
+            price = 74900.00,
+            country = "Китай"
         )
     )
 
